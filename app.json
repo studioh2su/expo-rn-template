@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "MY_APP_NAME",
+    "slug": "my-app-slug",
+    "owner": "YOUR_EXPO_USERNAME",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.yourapp",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.yourname.yourapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "myapp",
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ]
+  }
+}
